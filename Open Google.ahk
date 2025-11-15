@@ -1,5 +1,6 @@
-﻿^g:: 
-    if (WinActive("ahk_class Progman") || WinActive("ahk_class WorkerW")) {
-	run https://www.google.com
-    }
+﻿ #z:: 
+	run chrome.exe
+	;WinWaitActive, ahk.exe "C:\Program Files\Google\Chrome\Application\chrome.exe"
+ 	;WinActivate, ahk.exe "C:\Program Files\Google\Chrome\Application\chrome.exe"
+
 return

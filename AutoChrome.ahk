@@ -21,7 +21,7 @@ F9::
         }
     }
 
-    ; Step 3: Activate ONLY Google Chrome 
+    ; Step 3: Activate ONLY Google Chrome (not ChatGPT)
     SetTitleMatchMode, 2
     WinGet, idList, List, ahk_exe chrome.exe
     Loop, %idList%
